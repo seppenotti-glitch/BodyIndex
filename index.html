@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BodyIndex - калькулятор ИМТ</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="card">
+    <h1>BodyIndex</h1>
+    <p class="subtitle">Калькулятор индекса массы тела</p>
+    <form id="bmi-form" novalidate>
+      <label>Рост, см <input id="height" type="number" min="100" max="250" placeholder="например, 175"></label>
+      <label>Вес, кг <input id="weight" type="number" min="20" max="300" step="0.1" placeholder="например, 70"></label>
+      <button type="submit">Рассчитать</button>
+    </form>
+    <p id="error" class="error" role="alert"></p>
+    <div id="result" class="result" hidden></div>
+
+    <section>
+      <div class="history-head">
+        <h2>История расчетов</h2>
+        <button id="clear" class="ghost">Очистить</button>
+      </div>
+      <ol id="history"></ol>
+      <p id="history-empty" class="muted">История пуста</p>
+    </section>
+  </main>
+  <script type="module" src="src/main.js"></script>
+</body>
+</html>

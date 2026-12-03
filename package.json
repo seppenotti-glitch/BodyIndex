@@ -1,0 +1,12 @@
+{
+  "name": "bodyindex",
+  "version": "1.0.0",
+  "description": "BodyIndex - калькулятор индекса массы тела",
+  "type": "module",
+  "scripts": {
+    "lint": "node --check src/bmi.js && node --check src/main.js",
+    "test": "node --test tests/*.test.js",
+    "build": "rm -rf public && mkdir public && cp index.html styles.css public/ && cp -r src public/src"
+  },
+  "license": "MIT"
+}
