@@ -27,7 +27,7 @@ export function calcBmi(height, weight) {
 // Категории по шкале ВОЗ
 export function bmiCategory(bmi) {
   if (bmi < 18.5) return "Недостаточный вес";
-  if (bmi <= 25) return "Норма";
+  if (bmi < 25) return "Норма";
   if (bmi < 30) return "Избыточный вес";
   return "Ожирение";
 }
